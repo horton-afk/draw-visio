@@ -1,0 +1,13 @@
+interface:
+  display_name: draw-visio · Visio 可编辑技术图
+  short_description: 将 Word 配图、SVG 和技术方案重绘为可逐项编辑的 Visio 原生图形
+  default_prompt: 用 $draw-visio 将这张图重绘为可编辑的 Visio 文件，保留中文和箭头方向。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
